@@ -1,20 +1,20 @@
 {
-  "name": "mediapy",
-  "package": "mediapy",
-  "version": "1.0.0",
-  "title": "مكتبة mediapy — مكتبة mediapy للغة APL للغة APL",
-  "description": "مكتبة mediapy للغة APL. كلمات عربية للغة APL تلف حزمة mediapy.",
-  "entry": "mediapy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mediapy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mediapy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mediapy"
+ "name": "mediapy",
+ "package": "mediapy",
+ "version": "1.0.0",
+ "title": "مكتبة mediapy للغة APL",
+ "description": "مكتبة mediapy للغة APL. كلمات عربية للغة APL تلف حزمة mediapy.",
+ "entry": "mediapy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mediapy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mediapy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mediapy"
 }
