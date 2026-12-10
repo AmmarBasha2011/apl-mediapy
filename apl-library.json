@@ -3,7 +3,7 @@
  "package": "mediapy",
  "version": "1.0.0",
  "title": "مكتبة mediapy للغة APL",
- "description": "مكتبة mediapy للغة APL. كلمات عربية للغة APL تلف حزمة mediapy.",
+ "description": "عرض الصور والفيديو داخل الدفاتر بأسماء عربية: تحويل الأنواع والقيم اللونية.",
  "entry": "mediapy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
